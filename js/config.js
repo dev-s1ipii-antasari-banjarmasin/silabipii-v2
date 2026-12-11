@@ -5,6 +5,6 @@
  */
 window.SILAB_CONFIG = {
   GAS_API_URL:
-    "https://script.google.com/macros/s/AKfycbyumhhfsz4XLxhcgddCiK9Owkzwk9i-9iRk2-ymlP4dk5VcozGOSxz-mgNG1sjdTIpmHw/exec",
+    "https://script.google.com/macros/s/AKfycbysB5zltPV5CJ-IZJ7i3megY9yyvSxDBM9aiHe8T7c54tzKUNPz5q3zyU7YSr-UKs5C/exec",
   APP_VERSION: "2.3.0",
 };
